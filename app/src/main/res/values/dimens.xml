@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="padding_16">16dp</dimen>
+    <dimen name="margin_16">16dp</dimen>
+    <dimen name="margin_24">24dp</dimen>
+    <dimen name="corner_radius_16">16dp</dimen>
+    <dimen name="icon_padding_8">8dp</dimen>
+    <dimen name="icon_size_24">24dp</dimen>
+    <dimen name="header_height_56">56dp</dimen>
+    <dimen name="list_item_height_61">61dp</dimen>
+</resources>
