@@ -17,6 +17,7 @@
         android:padding="4dp">
 
         <ImageView
+            android:id="@+id/back_button"
             android:layout_width="@dimen/icon_size_24"
             android:layout_height="@dimen/icon_size_24"
             android:contentDescription="@string/back"
