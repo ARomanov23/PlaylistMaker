@@ -37,7 +37,7 @@
     <!--темная тема-->
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="@dimen/list_item_height_61"
+        android:layout_height="@dimen/list_item_height_60"
         android:gravity="center_vertical"
         android:orientation="horizontal">
 
@@ -58,7 +58,7 @@
     <!--поделиться приложением-->
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="@dimen/list_item_height_61"
+        android:layout_height="@dimen/list_item_height_60"
         android:gravity="center_vertical"
         android:orientation="horizontal">
 
@@ -81,7 +81,7 @@
     <!--написать в поддержку-->
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="@dimen/list_item_height_61"
+        android:layout_height="@dimen/list_item_height_60"
         android:gravity="center_vertical"
         android:orientation="horizontal">
 
@@ -104,7 +104,7 @@
     <!--пользовательское соглашение-->
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="@dimen/list_item_height_61"
+        android:layout_height="@dimen/list_item_height_60"
         android:gravity="center_vertical"
         android:orientation="horizontal">
 

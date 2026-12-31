@@ -7,5 +7,5 @@
     <dimen name="icon_padding_8">8dp</dimen>
     <dimen name="icon_size_24">24dp</dimen>
     <dimen name="header_height_56">56dp</dimen>
-    <dimen name="list_item_height_61">61dp</dimen>
+    <dimen name="list_item_height_60">60dp</dimen>
 </resources>
